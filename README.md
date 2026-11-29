@@ -26,9 +26,8 @@ p.79
 CD スペクトル法（circular dichroism sepctrocopy）→
 CD スペクトル法（circular dichroism spectroscopy)
 (sepctrocopy→spectroscopy)
-p.83 図1.68[D]	ωₓ = ω₀ = 0	ωₓ − ω_R = 0（ω₀自体は0ではない）
 p.87上から2行目「受信機」→「受信器」(他の箇所は「受信器」なので)
-p.88 図1.71説明	(2) サンプルの弱い正の…	(4)
+p.88 図1.71説明	(2) サンプルの弱い正の…	→(4)サンプルの弱い正の…
 
 -------
 p140 一番下
