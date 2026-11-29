@@ -28,6 +28,7 @@ CD スペクトル法（circular dichroism spectroscopy)
 (sepctrocopy→spectroscopy)
 p.87上から2行目「受信機」→「受信器」(他の箇所は「受信器」なので)
 p.88 図1.71説明	(2) サンプルの弱い正の…	→(4)サンプルの弱い正の…
+p.104 ピロール　構造式が「N」だけで、NHのHが抜けている
 
 -------
 p140 一番下
