@@ -21,7 +21,7 @@ p.76 問題1.16 N,N′-ジメチルアセトアミド→N,N-ジメチルアセ�
 p.76 表1.4	アセトン　CD₂(=O)CD₃→CD₃C(=O)CD₃
 p.76 表1.4	N,N-ジメチルホルムアミド　DMF-d₁→DMF-d₇
 p.76 表1.4	ベンゼン-d₆ 融点 −6.8	→ 6.8 ℃
-p.78 図1.64[C]	共鳴現像	共鳴現象
+p.78 図1.64[C]	共鳴現像のみが→共鳴現象のみが
 p.79 
 CD スペクトル法（circular dichroism sepctrocopy）→
 CD スペクトル法（circular dichroism spectroscopy)
