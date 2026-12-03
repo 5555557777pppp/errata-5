@@ -36,4 +36,17 @@ p140 一番下
 
 -------
 
+以下は参考文献
+[48]	Difusion→Diffusion	
+[140]	prerequisitetto→prerequisite to	
+[157]	28→38	
+[174]	1996→1966	
+[204]	qutomated→automated	
+[246]	gens→genes	
+[275]	Stand→Stang	(Peter J. Stang)
+[275]	Williamsの後の「a.」(余分) おそらくJ.E. Williams, P.J. Stang, and P.R. Schleyer	
+[296]	Geome→Genome
+[296]	URL の gdb→gdv ？
+[307]	Structuture→Structure	
+
 
