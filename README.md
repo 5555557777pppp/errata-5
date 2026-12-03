@@ -36,6 +36,11 @@ p140 一番下
 
 -------
 
+p.191 A.1.1 1行目
+ 「descrete probability」→
+「discrete probability」
+
+
 以下は参考文献
 [48]	Difusion→Diffusion	
 [140]	prerequisitetto→prerequisite to	
