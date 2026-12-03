@@ -39,6 +39,9 @@ p140 一番下
 p.191 A.1.1 1行目
  「descrete probability」→
 「discrete probability」
+p.198 下から8行目
+「この条件付き確率 P(D|Θ) は」→
+「この条件付き確率 P(Θ|D) は」→
 
 
 以下は参考文献
