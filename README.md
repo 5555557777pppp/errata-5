@@ -36,31 +36,6 @@ p140 一番下
 
 -------
 
-p.191 A.1.1 1行目
- 「descrete probability」→
-「discrete probability」
-p.197 下から2行目
-「α ≥ 0, β ≥ 0」→
-「α > 0, β > 0」
-p.198 下から8行目
-「この条件付き確率 P(D|Θ) は」→
-「この条件付き確率 P(Θ|D) は」
-p.199 図A.5の説明文　5行目
- 「尤度の曲面と事前確率分布の積分を」→
- 「尤度の曲面と事前確率分布の積を」
-
-
-以下は参考文献
-[48]	Difusion→Diffusion	
-[140]	prerequisitetto→prerequisite to	
-[157]	28→38	
-[174]	1996→1966	
-[204]	qutomated→automated	
-[246]	gens→genes	
-[275]	Stand→Stang	(Peter J. Stang)
-[275]	Williamsの後の「a.」(余分) おそらくJ.E. Williams, P.J. Stang, and P.R. Schleyer	
-[296]	Geome→Genome
-[296]	URL の gdb→gdv ？
-[307]	Structuture→Structure	
-
+p.180: 位相角 φ = tan⁻¹(R_M/X_M) は、Z = R + jX なら tan⁻¹(X_M/R_M) 
+p.183: 「漏電遮断器」と「漏電遮断機」が同一ページで混在
 
