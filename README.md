@@ -39,6 +39,28 @@ p.247 上から8,9行目(全3箇所) y_{i.}の上のbarが抜け
 p.249 上から15行目、p.257 問2(1)郡内→群内
 p.252 上から13行目　カフェイン200gのとき→カフェイン200mgのとき
 
+p.208の計算結果
+
+Call:
+glm(formula = bier ~ temp + yend + summ, family = gaussian)
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 143.2092    11.2134  12.771 4.49e-11 ***
+temp          2.3764     0.6506   3.652 0.001583 ** 
+yend         70.3541    15.6567   4.494 0.000222 ***
+summ         63.3122    12.8152   4.940 7.88e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for gaussian family taken to be 403.6612)
+
+    Null deviance: 40674.5  on 23  degrees of freedom
+Residual deviance:  8073.2  on 20  degrees of freedom
+AIC: 217.75
+
+Number of Fisher Scoring iterations: 2
+
 ------
 
 p.38 命題 3.1.4 「シンプレクテック変形」→「シンプレクティック変形」
