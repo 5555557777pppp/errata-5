@@ -1,5 +1,6 @@
 # errata-5
 
+p.26,1行目「neutral point clump」→「neutral point clamped」
 p.75 3行目　モノポーラ型 → ユニポーラ型(p42 表4.1ではユニポーラとなっている)
 p.75 8行目　short through → shoot through
 p.76 図5.9吹き出し「出力電圧と逆極性」→ 「出力電流と逆極性」(i>0,i<0のときとあるので)
