@@ -63,8 +63,8 @@ p.56,7行目 4/r₁≤4Klogqτ+4K(logqτ)(-1/√5)+80・・・の
 4K(logqτ)(-1/√5)の部分
 (4/r₂)cosθ₂≤4K(logqτ)(-1/√5)が実際は(4/r₂)cosθ₂≥4K(logqτ)(-1/√5)のため
 式が不成立
-r₂≥1/Klogqτからでる1/Klogqτ≥1/r₂とcosθ₂ ≤ -1/√5<0を合わせて
-cosθ₂/Klogqτ≤(1/r₂)cosθ₂
+r₂≥1/KlogqτからでるKlogqτ≥1/r₂とcosθ₂ ≤ -1/√5<0を合わせて
+cosθ₂Klogqτ≤(1/r₂)cosθ₂
 (4/r₂)cosθ₂≤4K(logqτ)(-1/√5)
 
 
