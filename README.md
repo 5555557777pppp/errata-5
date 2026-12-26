@@ -100,4 +100,4 @@ p.148 真ん中あたり　定理3.5 (ix) H₄ ≤ 476,266 →  H₄ ≤ 474,266
 ([35]Variants of the Selberg sieve, and bounded intervals containing many primes（2014）より)
 p.149 8行目Δ(β·1, a; q) → Δ(β·1; a, q) 
  12行目　Δ(α∗β, a; q) → Δ(α∗β; a, q) (p.148の下から2行目と表記を合わせると)
-y₀(log₂x)² / ((log x)² log₃x) は cx/log x にちょうど等しいので、「≤」は「=」
+p.156 9行目　y₀(log₂x)² / ((log x)² log₃x) ≤→ =y₀(log₂x)² / ((log x)² log₃x) 
