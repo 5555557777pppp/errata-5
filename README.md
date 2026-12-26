@@ -92,6 +92,7 @@ p.134 下から7行目　S₂⁽ᵐ⁾ の式　積の上端 m → k
 (∏μ(r_i)^2φ(r_i)^2/g(r_i)(r_i)^2)
 p.143 7行目　(1-Σt_i)^a+a_i+1 →(1-Σt_i)^a+a₁+1 (2行上より)
 p.144 1行目　右辺の積 ∏ᵏ → ∏ʳ(補題3.8より)
+p.145 下から3行目　右辺の分母　(k+b+c−1)! → (k+b+2c−1)!
 p.146下から2行目　(2A−2λA₁)a → (2A₂−2λA₁)a
 p.148 真ん中あたり　定理3.5 (ix) H₄ ≤ 476,266 →  H₄ ≤ 474,266
 ([35]Variants of the Selberg sieve, and bounded intervals containing many primes（2014）より)
