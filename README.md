@@ -66,7 +66,7 @@ p.86 上から3行目 δ=Q² として適用→δ=1/Q² として適用
 p.93 下から6行目　S₄の式「U≤m≤y/V」→「U<m≤y/V」(p.91のS₄ の式より)
 p.95 下から6行目「T<t≤2T」、「t/V≤m<U」→「T≤t<2T」、「t/V≤m≤U」
 p.95 下から9行目 「U/2<T≤UVを満たす」と「U/2≤2^l≤UVとして和をとる」の部分が<と≤で不一致
-p.104 フリードランダーとイワニッチ→フリードランダーとグランヴィル
+p.104 7行目　フリードランダーとイワニッチ→フリードランダーとグランヴィル
 Friedlander–Granville, Limitations to the equi-distribution of primes I
 p.113 IV) mod 7
 • 余り0：14
