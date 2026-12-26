@@ -98,3 +98,5 @@ p.145 下から3行目　右辺の分母　(k+b+c−1)! → (k+b+2c−1)!
 p.146下から2行目　(2A−2λA₁)a → (2A₂−2λA₁)a
 p.148 真ん中あたり　定理3.5 (ix) H₄ ≤ 476,266 →  H₄ ≤ 474,266
 ([35]Variants of the Selberg sieve, and bounded intervals containing many primes（2014）より)
+p.149 8行目Δ(β·1, a; q) → Δ(β·1; a, q) 
+ 12行目　Δ(α∗β, a; q) → Δ(α∗β; a, q) (p.148の下から2行目と表記を合わせると)
