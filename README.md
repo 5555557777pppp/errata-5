@@ -130,7 +130,8 @@ p.228 下から9行目　
 (T(z)が抜け)
 p.230 9行目「(A.28)の右辺第2項」→「(A.28)の第2項」
 p.231 1行目　x≥10 →x≥16 
-(log₃x/log₂≤αよりlog₃x>0が必要,log(log(logx)>0
+(log₃x/log₂≤αよりlog₃x>0が必要,log(log(logx))>0
+→log(logx))>e^0=1→logx>e→x>e^e
 
 
 
