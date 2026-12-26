@@ -104,3 +104,4 @@ p.156 9行目　y₀(log₂x)² / ((log x)² log₃x) ≤cx/log x → y₀(log�
 (p.155式(4.7) y₀:=cxlog x log₃x/(log x)²より)
 p.159 Y(Cx) ≥ y−x+1となる→Y(Cx) ≥ y−x-1となる
 (⌊y⌋−⌊x⌋ >(y-1)-x=y-x-1,⌊y⌋−⌊x⌋<y-(x-1)=y-x+1より)
+p.161、4行目 P(X=xᵢ | Y=yᵢ) → P(X=xᵢ | Y=yⱼ)
