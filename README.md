@@ -126,7 +126,7 @@ p.219 11行目　O(log²x) → O(√x log x)
 (φ(x)-θ(x)≤ log₂x ψ(√x)
 ψ(x) ≤ 2(log 2)x + O(log²x)のxを√xに置き換えると
 ψ(√x) ≤ 2(log 2)√x + O(log²√x)=O(√x)となるので
-(φ(x)-θ(x)≤ log₂x ψ(√x)≤log₂x O(√x)
+φ(x)-θ(x)≤ log₂x ψ(√x)≤log₂x O(√x)=logx/log2 O(√x)=O(√x logx)
 p.218の ψ(x) ≥ (log 2)x + O(log x) 
 p.225 最後の行右側　G_p(x/z, z) → G_p(x/p, z)
 p.226 下から6行目　第2項の Σ_{p<x} → Σ_{p<z}
