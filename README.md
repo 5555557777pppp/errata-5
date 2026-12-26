@@ -67,7 +67,7 @@ p.93 下から6行目　S₄の式「U≤m≤y/V」→「U<m≤y/V」(p.91のS�
 p.95 下から6行目「T<t≤2T」、「t/V≤m<U」→「T≤t<2T」、「t/V≤m≤U」
 p.95 下から9行目 「U/2<T≤UVを満たす」と「U/2≤2^l≤UVとして和をとる」の部分が<と≤で不一致
 p.104 7行目　フリードランダーとイワニッチ→フリードランダーとグランヴィル
-Friedlander–Granville, Limitations to the equi-distribution of primes I
+(Friedlander–Granville, Limitations to the equi-distribution of primes Iより)
 p.113  下から1、2行目
 A₂={2,8,12,18,20}→A₂={2,8,12,14,18,20}
 (IV) mod 7
