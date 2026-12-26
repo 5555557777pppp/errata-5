@@ -102,3 +102,4 @@ p.149 8行目Δ(β·1, a; q) → Δ(β·1; a, q)
  12行目　Δ(α∗β, a; q) → Δ(α∗β; a, q) (p.148の下から2行目と表記を合わせると)
 p.156 9行目　y₀(log₂x)² / ((log x)² log₃x) ≤cx/log x → y₀(log₂x)² / ((log x)² log₃x) =cx/log x 
 (p.155式(4.7) y₀:=cxlog x log₃x/(log x)²より)
+p.159 
