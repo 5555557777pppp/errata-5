@@ -91,3 +91,4 @@ p.134 2行目　z = log R → z = R (もしくはlogz=logR)
 p.134 下から7行目　S₂⁽ᵐ⁾ の式　積の上端 m → k 
 (Πμ(r_i)^2φ(r_i)^2/g(r_i)(r_i)^2)
 p.148 定理3.5 (ix) H₄ ≤ 476,266 →  H₄ ≤ 474,266
+([35]Variants of the Selberg sieve, and bounded intervals containing many primes（2014年）より)
